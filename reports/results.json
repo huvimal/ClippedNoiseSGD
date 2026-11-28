@@ -1,0 +1,72 @@
+{
+  "project": "ClippedNoiseSGD",
+  "number": 52,
+  "status": "local_run_passed",
+  "timestamp_utc": "2026-11-28T06:05:27Z",
+  "duration_seconds": 0.17670011520385742,
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "dependencies": {
+    "numpy": "2.4.6",
+    "Pillow": "13.0.0",
+    "torch": "2.10.0+cpu",
+    "transformers": "4.57.6",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.32.0",
+    "mcp": "2.3.0"
+  },
+  "source_sha256": {
+    "common.py": "f195b9f74b106fc8deb5aa2d5f220ffc308c53f4491f5b698328a393827f0702",
+    "experiment.py": "6d0641f1401815b1b967d4357221ce76b36e24a3c5e61c91c85769823af89fc4",
+    "project.json": "08a36a2e2dd521bff265a57587728b93ca2a7adc7866d7809a4b86f5a176d565",
+    "requirements.txt": "33eb232b2ead4ffff0e3b1256e457b26477d2ea6eded746b44a2bbcb53463814",
+    "run.py": "87dce0e01f672499c6cf59c0de271ece93cb7a6f260c8d68ef9b6aa5a8698110"
+  },
+  "result": {
+    "operating_points": [
+      {
+        "noise_multiplier": 0,
+        "accuracy": 0.88,
+        "precision": 0.8522727272727273,
+        "recall": 0.872093023255814,
+        "f1": 0.8620689655172414,
+        "average_precision": 0.9360747625639189,
+        "fp": 13,
+        "fn": 11,
+        "cases": 200
+      },
+      {
+        "noise_multiplier": 1,
+        "accuracy": 0.88,
+        "precision": 0.8604651162790697,
+        "recall": 0.8604651162790697,
+        "f1": 0.8604651162790697,
+        "average_precision": 0.9371744516918846,
+        "fp": 12,
+        "fn": 12,
+        "cases": 200
+      },
+      {
+        "noise_multiplier": 4,
+        "accuracy": 0.885,
+        "precision": 0.8705882352941177,
+        "recall": 0.8604651162790697,
+        "f1": 0.8654970760233918,
+        "average_precision": 0.9386556564263063,
+        "fp": 11,
+        "fn": 12,
+        "cases": 200
+      }
+    ],
+    "clip_norm": 1.0,
+    "batch_size": 64,
+    "steps": 100,
+    "checks": [
+      "Per-record gradients obey clipping bound",
+      "Zero gradient remains zero"
+    ],
+    "scope": "Actual clipped noisy logistic SGD mechanics on synthetic data. No privacy accountant, epsilon/delta claim or formal differential-privacy guarantee."
+  },
+  "models_used": [],
+  "publication_note": "Local fixture checks passed, not independent validation or user approval. Review this run before publishing."
+}

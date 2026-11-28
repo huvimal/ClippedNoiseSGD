@@ -1,0 +1,13 @@
+{
+  "number": 52,
+  "name": "ClippedNoiseSGD",
+  "short": "Clipped noisy optimization",
+  "summary": "Train classifiers with per-record gradient clipping and declared Gaussian noise, preserving utility tradeoffs.",
+  "scope": "Actual clipped noisy logistic SGD mechanics on synthetic data. No privacy accountant, epsilon/delta claim or formal differential-privacy guarantee.",
+  "skills": [
+    "Python",
+    "Machine Learning",
+    "Data Processing",
+    "Software Testing"
+  ]
+}

@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ClippedNoiseSGD</title><style>body{font:16px system-ui;background:#0c1524;color:#ecf4ff;max-width:1100px;margin:40px auto;padding:24px}h1{font-size:40px}p{line-height:1.6;color:#bfd0df}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#14283b;border-radius:16px;padding:24px}strong{color:#58e0b8}</style><h1>ClippedNoiseSGD</h1><p><strong>Measured local experiment</strong> · 2026-11-28T06:05:27Z</p><p>Actual clipped noisy logistic SGD mechanics on synthetic data. No privacy accountant, epsilon/delta claim or formal differential-privacy guarantee.</p><pre>{
+  &quot;operating_points&quot;: [
+    {
+      &quot;noise_multiplier&quot;: 0,
+      &quot;accuracy&quot;: 0.88,
+      &quot;precision&quot;: 0.8522727272727273,
+      &quot;recall&quot;: 0.872093023255814,
+      &quot;f1&quot;: 0.8620689655172414,
+      &quot;average_precision&quot;: 0.9360747625639189,
+      &quot;fp&quot;: 13,
+      &quot;fn&quot;: 11,
+      &quot;cases&quot;: 200
+    },
+    {
+      &quot;noise_multiplier&quot;: 1,
+      &quot;accuracy&quot;: 0.88,
+      &quot;precision&quot;: 0.8604651162790697,
+      &quot;recall&quot;: 0.8604651162790697,
+      &quot;f1&quot;: 0.8604651162790697,
+      &quot;average_precision&quot;: 0.9371744516918846,
+      &quot;fp&quot;: 12,
+      &quot;fn&quot;: 12,
+      &quot;cases&quot;: 200
+    },
+    {
+      &quot;noise_multiplier&quot;: 4,
+      &quot;accuracy&quot;: 0.885,
+      &quot;precision&quot;: 0.8705882352941177,
+      &quot;recall&quot;: 0.8604651162790697,
+      &quot;f1&quot;: 0.8654970760233918,
+      &quot;average_precision&quot;: 0.9386556564263063,
+      &quot;fp&quot;: 11,
+      &quot;fn&quot;: 12,
+      &quot;cases&quot;: 200
+    }
+  ],
+  &quot;clip_norm&quot;: 1.0,
+  &quot;batch_size&quot;: 64,
+  &quot;steps&quot;: 100,
+  &quot;checks&quot;: [
+    &quot;Per-record gradients obey clipping bound&quot;,
+    &quot;Zero gradient remains zero&quot;
+  ],
+  &quot;scope&quot;: &quot;Actual clipped noisy logistic SGD mechanics on synthetic data. No privacy accountant, epsilon/delta claim or formal differential-privacy guarantee.&quot;
+}</pre><p>Authored small fixtures unless explicitly stated otherwise. Inspect errors, assumptions and limitations before sharing. No automatic external actions.</p></html>
